@@ -36,7 +36,7 @@ const translations = {
         "Discuss a project or just want to say hi? My inbox is open for all.",
       emailViaGmail: "Email via Gmail",
       github: "GitHub",
-      linkedin: "LinkedIn"
+      facebook: "Facebook"
     },
     footer: {
       rights: "All rights reserved."
@@ -84,7 +84,7 @@ const translations = {
         "Muốn thảo luận dự án hoặc chào hỏi? Hộp thư của tôi luôn sẵn sàng.",
       emailViaGmail: "Gửi email qua Gmail",
       github: "GitHub",
-      linkedin: "LinkedIn"
+      facebook: "Facebook"
     },
     footer: {
       rights: "Đã đăng ký bản quyền."

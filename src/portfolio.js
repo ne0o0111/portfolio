@@ -35,6 +35,8 @@ const greeting = {
 // Social Media Links
 
 const socialMediaLinks = {
+  github: "https://github.com/ne0o0111",
+  facebook: "https://www.facebook.com/hoang.tran.0111",
   gmail: "tranhoang011101@gmail.com",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
