@@ -48,6 +48,10 @@
   color: $textColor !important;
 }
 
+.greeting-name {
+  white-space: nowrap;
+}
+
 .greeting-text-p {
   font-size: 30px;
   line-height: 40px;

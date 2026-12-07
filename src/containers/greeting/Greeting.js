@@ -14,6 +14,13 @@ export default function Greeting() {
   if (!greeting.displayGreeting) {
     return null;
   }
+  const nameStart = greeting.title.indexOf(greeting.username);
+  const titleBefore =
+    nameStart === -1 ? greeting.title : greeting.title.slice(0, nameStart);
+  const titleAfter =
+    nameStart === -1
+      ? ""
+      : greeting.title.slice(nameStart + greeting.username.length);
   return (
     <Fade bottom duration={1000} distance="40px">
       <div className="greet-main" id="greeting">
@@ -23,8 +30,11 @@ export default function Greeting() {
               <h1
                 className={isDark ? "dark-mode greeting-text" : "greeting-text"}
               >
-                {" "}
-                {greeting.title}{" "}
+                {titleBefore}
+                {nameStart === -1 ? null : (
+                  <span className="greeting-name">{greeting.username}</span>
+                )}
+                {titleAfter}{" "}
                 <span className="wave-emoji">{emoji("👋")}</span>
               </h1>
               <p

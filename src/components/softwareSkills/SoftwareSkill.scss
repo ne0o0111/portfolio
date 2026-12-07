@@ -15,6 +15,15 @@
   margin-bottom: 20px;
 }
 
+.software-skill-inline > img {
+  width: 3rem;
+  height: 3rem;
+}
+
+.dark-mode .software-skill-inline > img.mono-icon {
+  filter: invert(1);
+}
+
 .software-skill-inline > i {
   color: $subTitle;
 }
