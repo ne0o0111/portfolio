@@ -3,6 +3,7 @@ import "./StartupProjects.scss";
 import {bigProjects} from "../../portfolio";
 import {Fade} from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
+import useTranslation from "../../hooks/useTranslation";
 
 export default function StartupProject() {
   function openUrlInNewTab(url) {
@@ -14,6 +15,7 @@ export default function StartupProject() {
   }
 
   const {isDark} = useContext(StyleContext);
+  const {L} = useTranslation();
   if (!bigProjects.display) {
     return null;
   }
@@ -21,7 +23,7 @@ export default function StartupProject() {
     <Fade bottom duration={1000} distance="20px">
       <div className="main" id="projects">
         <div>
-          <h1 className="skills-heading">{bigProjects.title}</h1>
+          <h1 className="skills-heading">{L(bigProjects.title)}</h1>
           <p
             className={
               isDark
@@ -29,7 +31,7 @@ export default function StartupProject() {
                 : "subTitle project-subtitle"
             }
           >
-            {bigProjects.subtitle}
+            {L(bigProjects.subtitle)}
           </p>
 
           <div className="projects-container">
@@ -54,14 +56,14 @@ export default function StartupProject() {
                     <h5
                       className={isDark ? "dark-mode card-title" : "card-title"}
                     >
-                      {project.projectName}
+                      {L(project.projectName)}
                     </h5>
                     <p
                       className={
                         isDark ? "dark-mode card-subtitle" : "card-subtitle"
                       }
                     >
-                      {project.projectDesc}
+                      {L(project.projectDesc)}
                     </p>
                     {project.footerLink ? (
                       <div className="project-card-footer">
@@ -74,7 +76,7 @@ export default function StartupProject() {
                               }
                               onClick={() => openUrlInNewTab(link.url)}
                             >
-                              {link.name}
+                              {L(link.name)}
                             </span>
                           );
                         })}

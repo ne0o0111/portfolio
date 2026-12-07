@@ -8,19 +8,22 @@ import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
 import {illustration, greeting} from "../../portfolio";
 import StyleContext from "../../contexts/StyleContext";
+import useTranslation from "../../hooks/useTranslation";
 
 export default function Greeting() {
   const {isDark} = useContext(StyleContext);
+  const {t, L} = useTranslation();
   if (!greeting.displayGreeting) {
     return null;
   }
-  const nameStart = greeting.title.indexOf(greeting.username);
+  const title = L(greeting.title);
+  const nameStart = title.indexOf(greeting.username);
   const titleBefore =
-    nameStart === -1 ? greeting.title : greeting.title.slice(0, nameStart);
+    nameStart === -1 ? title : title.slice(0, nameStart);
   const titleAfter =
     nameStart === -1
       ? ""
-      : greeting.title.slice(nameStart + greeting.username.length);
+      : title.slice(nameStart + greeting.username.length);
   return (
     <Fade bottom duration={1000} distance="40px">
       <div className="greet-main" id="greeting">
@@ -44,19 +47,19 @@ export default function Greeting() {
                     : "greeting-text-p subTitle"
                 }
               >
-                {greeting.subTitle}
+                {L(greeting.subTitle)}
               </p>
               <div id="resume" className="empty-div"></div>
               <SocialMedia />
               <div className="button-greeting-div">
-                <Button text="Contact me" href="#contact" />
+                <Button text={t("greeting.contactMe")} href="#contact" />
                 {greeting.resumeLink && (
                   <a
                     href={require("./resume.pdf")}
                     download="Tran-Hoang-CV.pdf"
                     className="download-link-button"
                   >
-                    <Button text="Download my resume" />
+                    <Button text={t("greeting.downloadResume")} />
                   </a>
                 )}
               </div>

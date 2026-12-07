@@ -2,20 +2,23 @@ import React, {createRef, useContext} from "react";
 import {Fade, Slide} from "react-reveal";
 import "./EducationCard.scss";
 import StyleContext from "../../contexts/StyleContext";
+import useTranslation from "../../hooks/useTranslation";
 
 export default function EducationCard({school}) {
   const imgRef = createRef();
+  const {L} = useTranslation();
 
   const GetDescBullets = ({descBullets}) => {
     return descBullets
       ? descBullets.map((item, i) => (
           <li key={i} className="subTitle">
-            {item}
+            {L(item)}
           </li>
         ))
       : null;
   };
   const {isDark} = useContext(StyleContext);
+  const schoolName = L(school.schoolName);
 
   if (!school.logo)
     console.error(`Image of ${school.name} is missing in education section`);
@@ -30,12 +33,12 @@ export default function EducationCard({school}) {
                 ref={imgRef}
                 className="education-roundedimg"
                 src={school.logo}
-                alt={school.schoolName}
+                alt={schoolName}
               />
             </div>
           )}
           <div className="education-card-right">
-            <h5 className="education-text-school">{school.schoolName}</h5>
+            <h5 className="education-text-school">{schoolName}</h5>
 
             <div className="education-text-details">
               <h5
@@ -45,16 +48,16 @@ export default function EducationCard({school}) {
                     : "education-text-subHeader"
                 }
               >
-                {school.subHeader}
+                {L(school.subHeader)}
               </h5>
               <p
                 className={`${
                   isDark ? "dark-mode" : ""
                 } education-text-duration`}
               >
-                {school.duration}
+                {L(school.duration)}
               </p>
-              <p className="education-text-desc">{school.desc}</p>
+              <p className="education-text-desc">{L(school.desc)}</p>
               <div className="education-text-bullets">
                 <ul>
                   <GetDescBullets descBullets={school.descBullets} />

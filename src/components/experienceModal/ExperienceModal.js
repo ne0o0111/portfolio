@@ -1,6 +1,7 @@
 import React, {useEffect} from "react";
 import ReactDOM from "react-dom";
 import "./ExperienceModal.scss";
+import useTranslation from "../../hooks/useTranslation";
 
 function BulletList({items, tone = "primary"}) {
   if (!items || items.length === 0) {
@@ -40,6 +41,8 @@ function getCompanyIcon(company) {
 }
 
 export default function ExperienceModal({experience, isDark, onClose}) {
+  const {t} = useTranslation();
+
   useEffect(() => {
     if (!experience) {
       return undefined;
@@ -101,7 +104,7 @@ export default function ExperienceModal({experience, isDark, onClose}) {
           <button
             type="button"
             className="experience-modal-close-icon"
-            aria-label="Close modal"
+            aria-label={t("experience.closeModal")}
             onClick={onClose}
           >
             <i className="fas fa-times" aria-hidden="true" />
@@ -124,14 +127,14 @@ export default function ExperienceModal({experience, isDark, onClose}) {
 
           {experience.descBullets && experience.descBullets.length > 0 ? (
             <section className="experience-modal-section">
-              <h3>Key responsibilities</h3>
+              <h3>{t("experience.keyResponsibilities")}</h3>
               <BulletList items={experience.descBullets} tone="primary" />
             </section>
           ) : null}
 
           {projects.length > 0 ? (
             <section className="experience-modal-section">
-              <h3>Projects</h3>
+              <h3>{t("experience.projects")}</h3>
               <div className="experience-modal-projects">
                 {projects.map((project, index) => (
                   <article key={index} className="experience-modal-project">
@@ -164,7 +167,7 @@ export default function ExperienceModal({experience, isDark, onClose}) {
             className="experience-modal-close-button"
             onClick={onClose}
           >
-            Close
+            {t("experience.close")}
           </button>
         </footer>
       </div>

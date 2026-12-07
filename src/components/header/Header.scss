@@ -45,6 +45,12 @@
   text-decoration: none;
 }
 
+.header li.lang-toggle-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+}
+
 .header li a:hover,
 .header .menu-btn:hover {
   background-color: $headerHoverBG;

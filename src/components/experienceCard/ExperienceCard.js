@@ -1,5 +1,6 @@
 import React from "react";
 import "./ExperienceCard.scss";
+import useTranslation from "../../hooks/useTranslation";
 
 export default function ExperienceCard({
   cardInfo,
@@ -8,6 +9,7 @@ export default function ExperienceCard({
   variant = "compact",
   year = ""
 }) {
+  const {t} = useTranslation();
   const bullets = (cardInfo.descBullets || []).slice(0, 2);
   const darkClass = isDark ? "experience-card-dark" : "";
 
@@ -71,7 +73,7 @@ export default function ExperienceCard({
             </ul>
             {onClick && (
               <p className="experience-card-hint experience-card-hint-right">
-                Xem chi tiết →
+                {t("experience.viewDetailsHint")}
               </p>
             )}
           </div>

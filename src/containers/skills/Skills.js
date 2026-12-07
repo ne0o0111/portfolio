@@ -6,9 +6,11 @@ import {Fade} from "react-reveal";
 import codingPerson from "../../assets/lottie/codingPerson";
 import DisplayLottie from "../../components/displayLottie/DisplayLottie";
 import StyleContext from "../../contexts/StyleContext";
+import useTranslation from "../../hooks/useTranslation";
 
 export default function Skills() {
   const {isDark} = useContext(StyleContext);
+  const {L} = useTranslation();
   if (!skillsSection.display) {
     return null;
   }
@@ -32,7 +34,7 @@ export default function Skills() {
             <h1
               className={isDark ? "dark-mode skills-heading" : "skills-heading"}
             >
-              {skillsSection.title}{" "}
+              {L(skillsSection.title)}{" "}
             </h1>
             <p
               className={
@@ -41,7 +43,7 @@ export default function Skills() {
                   : "subTitle skills-text-subtitle"
               }
             >
-              {skillsSection.subTitle}
+              {L(skillsSection.subTitle)}
             </p>
             <SoftwareSkill />
             <div>
@@ -55,7 +57,7 @@ export default function Skills() {
                         : "subTitle skills-text"
                     }
                   >
-                    {skills}
+                    {L(skills)}
                   </p>
                 );
               })}

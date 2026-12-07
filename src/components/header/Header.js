@@ -2,7 +2,9 @@ import React, {useContext} from "react";
 import Headroom from "react-headroom";
 import "./Header.scss";
 import ToggleSwitch from "../ToggleSwitch/ToggleSwitch";
+import LanguageToggle from "../languageToggle/LanguageToggle";
 import StyleContext from "../../contexts/StyleContext";
+import useTranslation from "../../hooks/useTranslation";
 import {
   greeting,
   workExperiences,
@@ -11,11 +13,13 @@ import {
   blogSection,
   talkSection,
   achievementSection,
-  resumeSection
+  resumeSection,
+  bigProjects
 } from "../../portfolio";
 
 function Header() {
   const {isDark} = useContext(StyleContext);
+  const {t} = useTranslation();
   const viewExperience = workExperiences.display;
   const viewOpenSource = openSource.display;
   const viewSkills = skillsSection.display;
@@ -23,6 +27,7 @@ function Header() {
   const viewBlog = blogSection.display;
   const viewTalks = talkSection.display;
   const viewResume = resumeSection.display;
+  const viewProjects = bigProjects.display;
 
   return (
     <Headroom>
@@ -43,12 +48,17 @@ function Header() {
         <ul className={isDark ? "dark-menu menu" : "menu"}>
           {viewSkills && (
             <li>
-              <a href="#skills">Skills</a>
+              <a href="#skills">{t("nav.skills")}</a>
             </li>
           )}
           {viewExperience && (
             <li>
-              <a href="#experience">Work Experiences</a>
+              <a href="#experience">{t("nav.experience")}</a>
+            </li>
+          )}
+          {viewProjects && (
+            <li>
+              <a href="#projects">{t("nav.projects")}</a>
             </li>
           )}
           {viewOpenSource && (
@@ -73,11 +83,14 @@ function Header() {
           )}
           {viewResume && (
             <li>
-              <a href="#resume">Resume</a>
+              <a href="#resume">{t("nav.resume")}</a>
             </li>
           )}
           <li>
-            <a href="#contact">Contact Me</a>
+            <a href="#contact">{t("nav.contact")}</a>
+          </li>
+          <li className="lang-toggle-item">
+            <LanguageToggle />
           </li>
           <li>
             {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}

@@ -5,6 +5,7 @@ import ExperienceModal from "../../components/experienceModal/ExperienceModal";
 import {workExperiences} from "../../portfolio";
 import {Fade} from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
+import useTranslation from "../../hooks/useTranslation";
 
 function getStartYear(date) {
   const m = String(date || "").match(/(19|20)\d{2}/);
@@ -17,14 +18,17 @@ function getCardVariant() {
 
 export default function WorkExperience() {
   const {isDark} = useContext(StyleContext);
+  const {t, L, localize} = useTranslation();
   const [selectedExperience, setSelectedExperience] = useState(null);
 
   if (!workExperiences.display) return null;
 
   const items = workExperiences.experience.map((card, i) => {
-    const year = getStartYear(card.date);
+    const year = getStartYear(L(card.date));
     const prevYear =
-      i > 0 ? getStartYear(workExperiences.experience[i - 1].date) : null;
+      i > 0
+        ? getStartYear(L(workExperiences.experience[i - 1].date))
+        : null;
     return {
       card,
       variant: getCardVariant(),
@@ -41,7 +45,7 @@ export default function WorkExperience() {
           }`}
           id="workExperience"
         >
-          <h1 className="experience-heading">Experiences</h1>
+          <h1 className="experience-heading">{t("experience.title")}</h1>
 
           <div className="experience-timeline">
             <div className="experience-timeline-line" aria-hidden="true" />
@@ -56,10 +60,10 @@ export default function WorkExperience() {
                   onClick={() => setSelectedExperience(card)}
                   cardInfo={{
                     company: card.company,
-                    desc: card.desc,
-                    date: card.date,
-                    role: card.role,
-                    descBullets: card.descBullets
+                    desc: L(card.desc),
+                    date: L(card.date),
+                    role: L(card.role),
+                    descBullets: (card.descBullets || []).map(item => L(item))
                   }}
                 />
               ))}
@@ -69,7 +73,9 @@ export default function WorkExperience() {
       </Fade>
 
       <ExperienceModal
-        experience={selectedExperience}
+        experience={
+          selectedExperience ? localize(selectedExperience) : null
+        }
         isDark={isDark}
         onClose={() => setSelectedExperience(null)}
       />

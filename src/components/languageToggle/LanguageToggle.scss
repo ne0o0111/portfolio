@@ -1,0 +1,44 @@
+@import "../../_globalColor";
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: rgba(134, 142, 150, 0.1);
+}
+
+.lang-toggle-dark {
+  border-color: rgba(70, 69, 85, 0.55);
+  background: rgba(22, 27, 39, 0.55);
+}
+
+.lang-toggle-btn {
+  border: none;
+  background: transparent;
+  color: $subTitle;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 0.45rem 0.65rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lang-toggle-dark .lang-toggle-btn {
+  color: rgba(199, 196, 216, 0.85);
+}
+
+.lang-toggle-btn.is-active {
+  background: $githubProfileCardBorder;
+  color: #ffffff;
+}
+
+.lang-toggle-btn:focus-visible {
+  outline: 2px solid $githubProfileCardBorder;
+  outline-offset: 2px;
+}
