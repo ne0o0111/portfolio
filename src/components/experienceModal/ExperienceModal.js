@@ -19,6 +19,26 @@ function BulletList({items, tone = "primary"}) {
   );
 }
 
+function getCompanyIcon(company) {
+  const name = (company || "").toLowerCase();
+  if (name.includes("school") || name.includes("health")) {
+    return "fas fa-heartbeat";
+  }
+  if (name.includes("sao") || name.includes("khu")) {
+    return "fas fa-laptop-medical";
+  }
+  if (name.includes("base")) {
+    return "fas fa-building";
+  }
+  if (name.includes("solashi")) {
+    return "fab fa-bitcoin";
+  }
+  if (name.includes("freelancer")) {
+    return "fas fa-user-tie";
+  }
+  return "fas fa-briefcase";
+}
+
 export default function ExperienceModal({experience, isDark, onClose}) {
   useEffect(() => {
     if (!experience) {
@@ -64,11 +84,14 @@ export default function ExperienceModal({experience, isDark, onClose}) {
       >
         <header className="experience-modal-header">
           <div className="experience-modal-company">
-            <div className="experience-modal-logo-wrap">
-              <img
-                src={experience.companylogo}
-                alt=""
-                className="experience-modal-logo"
+            <div
+              className="experience-modal-logo-wrap"
+              aria-hidden="true"
+            >
+              <i
+                className={`experience-modal-logo-icon ${getCompanyIcon(
+                  experience.company
+                )}`}
               />
             </div>
             <span className="experience-modal-company-name">
@@ -91,7 +114,7 @@ export default function ExperienceModal({experience, isDark, onClose}) {
               {experience.role}
             </h2>
             <span className="experience-modal-date-chip">
-              <i className="far fa-calendar-alt" aria-hidden="true" />
+              <i className="far fa-clock" aria-hidden="true" />
               {experience.date}
             </span>
             {experience.desc ? (

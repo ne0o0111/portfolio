@@ -42,13 +42,26 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "REACT, NESTJS, NEXT.JS AND REACT NATIVE",
+  subTitle: "FULL STACK · MOBILE · HEALTHCARE & WORKPLACE PRODUCTS",
   skills: [
     emoji(
-      "⚡ Build cross-platform mobile apps with React Native for iOS and Android"
+      "⚡ Build and ship React Native apps for iOS/Android (Base HRM suite, School Health)"
     ),
-    emoji("⚡ Build web apps and dashboards with React and Next.js"),
-    emoji("⚡ Build backend services and APIs with NestJS / Node.js")
+    emoji(
+      "⚡ Build admin dashboards and web portals with React, Next.js and MUI"
+    ),
+    emoji(
+      "⚡ Design NestJS APIs with TypeORM, PostgreSQL, Redis, RabbitMQ and Socket.IO"
+    ),
+    emoji(
+      "⚡ Own School Health end-to-end: measure devices (MQTT), Zalo mini app, reports, production ops"
+    ),
+    emoji(
+      "⚡ Integrate Firebase messaging/analytics, push notifications and App Store / Play releases"
+    ),
+    emoji(
+      "⚡ Deploy with Docker, Nginx, CI-friendly scripts; Excel/PDF import-export for ops teams"
+    )
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -56,13 +69,12 @@ https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
     {
-      skillName: "React",
+      skillName: "React Native",
       fontAwesomeClassname: "fab fa-react"
     },
     {
-      skillName: "NestJS",
-      iconSrc:
-        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg"
+      skillName: "React",
+      fontAwesomeClassname: "fab fa-react"
     },
     {
       skillName: "Next.js",
@@ -71,8 +83,105 @@ https://fontawesome.com/icons?d=gallery */
       mono: true
     },
     {
-      skillName: "React Native",
-      fontAwesomeClassname: "fab fa-react"
+      skillName: "TypeScript",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+    },
+    {
+      skillName: "JavaScript",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+    },
+    {
+      skillName: "NestJS",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg"
+    },
+    {
+      skillName: "Node.js",
+      fontAwesomeClassname: "fab fa-node"
+    },
+    {
+      skillName: "PostgreSQL",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+    },
+    {
+      skillName: "Redis",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"
+    },
+    {
+      skillName: "RabbitMQ",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg"
+    },
+    {
+      skillName: "Socket.IO",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg",
+      mono: true
+    },
+    {
+      skillName: "Redux",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg"
+    },
+    {
+      skillName: "MUI",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg"
+    },
+    {
+      skillName: "Firebase",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"
+    },
+    {
+      skillName: "Docker",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+    },
+    {
+      skillName: "Nginx",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg"
+    },
+    {
+      skillName: "Swagger",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg"
+    },
+    {
+      skillName: "Git",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+    },
+    {
+      skillName: "Android",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg"
+    },
+    {
+      skillName: "iOS",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg",
+      mono: true
+    },
+    {
+      skillName: "Tailwind",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
+    },
+    {
+      skillName: "pnpm",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pnpm/pnpm-original.svg"
+    },
+    {
+      skillName: "Yarn",
+      iconSrc:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original.svg"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -107,12 +216,28 @@ const techStack = {
       progressPercentage: "90%"
     },
     {
-      Stack: "NestJS",
-      progressPercentage: "85%"
+      Stack: "NestJS / Node.js",
+      progressPercentage: "88%"
     },
     {
       Stack: "TypeScript",
-      progressPercentage: "85%"
+      progressPercentage: "88%"
+    },
+    {
+      Stack: "PostgreSQL / TypeORM",
+      progressPercentage: "80%"
+    },
+    {
+      Stack: "Firebase / Push / Ops",
+      progressPercentage: "78%"
+    },
+    {
+      Stack: "Redis / RabbitMQ / Socket.IO",
+      progressPercentage: "75%"
+    },
+    {
+      Stack: "Docker / Nginx / Deploy",
+      progressPercentage: "72%"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
@@ -126,7 +251,6 @@ const workExperiences = {
     {
       role: "Fullstack Developer",
       company: "Sao Khuê",
-      companylogo: require("./assets/images/saoKhueLogo.png"),
       date: "01/2026 – 12/2026",
       desc: "Công Ty TNHH Dịch Vụ Phần Mềm Sao Khuê. Tham gia phát triển hệ thống y tế và ứng dụng di động đa nền tảng.",
       descBullets: [
@@ -160,7 +284,6 @@ const workExperiences = {
     {
       role: "Founder / Product Owner",
       company: "School Health",
-      companylogo: require("./assets/images/schoolHealthLogo.png"),
       date: "09/2023 – Present",
       desc: "Xây dựng và làm chủ vòng đời sản phẩm hệ thống Y tế học đường từ ý tưởng, thiết kế đến lập trình và vận hành trên toàn tỉnh Nghệ An.",
       descBullets: [
@@ -186,7 +309,6 @@ const workExperiences = {
     {
       role: "Fullstack Developer",
       company: "Freelancer",
-      companylogo: require("./assets/images/freelancerLogo.png"),
       date: "10/2022 – 09/2023",
       desc: "Thiết kế, phát triển và bảo trì app React Native cùng website React / Next.js. Thường đảm nhận Leader team Mobile.",
       descBullets: [
@@ -227,7 +349,6 @@ const workExperiences = {
     {
       role: "React Native Developer",
       company: "Solashi Holdings",
-      companylogo: require("./assets/images/solashiLogo.png"),
       date: "10/2022 – 12/2022",
       desc: "Phát triển, bảo trì và nâng cấp ứng dụng di động tích hợp Blockchain cho khách hàng Nhật Bản.",
       descBullets: [
@@ -251,7 +372,6 @@ const workExperiences = {
     {
       role: "Mobile Developer",
       company: "Base Enterprise",
-      companylogo: require("./assets/images/baseLogo.png"),
       date: "09/2021 – 09/2022",
       desc: "Phát triển, nâng cấp và bảo trì các ứng dụng React Native trong hệ sinh thái quản trị doanh nghiệp Base.vn.",
       descBullets: [
@@ -323,49 +443,49 @@ const bigProjects = {
   subtitle: "SELECTED PRODUCTS AND APPS FROM MY WORK",
   projects: [
     {
-      image: require("./assets/images/projectSchoolHealth.png"),
+      icon: "fas fa-heartbeat",
       projectName: "School Health",
       projectDesc:
         "Hệ thống y tế học đường toàn tỉnh Nghệ An: hồ sơ sức khỏe, khám định kỳ, tiêm chủng, sự cố y tế và báo cáo liên thông.",
       footerLink: []
     },
     {
-      image: require("./assets/images/projectBase.png"),
+      icon: "fas fa-building",
       projectName: "Base.vn Mobile Apps",
       projectDesc:
         "Workflow, Time-off, Overtime, Interview & Meeting trên React Native trong hệ sinh thái quản trị doanh nghiệp Base.",
       footerLink: []
     },
     {
-      image: require("./assets/images/projectShinobi.png"),
+      icon: "fas fa-wallet",
       projectName: "Shinobi Wallet",
       projectDesc:
         "Ví crypto React Native, migrate JS sang TypeScript, tích hợp Web3 và ethers.js.",
       footerLink: []
     },
     {
-      image: require("./assets/images/projectBicycleFi.png"),
+      icon: "fas fa-biking",
       projectName: "BicycleFi",
       projectDesc:
         "App đạp xe nhận thưởng coin ảo: UX/UI, Smart Contract, Firebase, OneSignal, WalletConnect, IAP.",
       footerLink: []
     },
     {
-      image: require("./assets/images/projectSumo.png"),
+      icon: "fas fa-coins",
       projectName: "Sumo Wallet",
       projectDesc:
         "App quản lý tài chính và tài sản số, fork MetaMask, Web3, ethers.js, WalletConnect.",
       footerLink: []
     },
     {
-      image: require("./assets/images/projectTwinU.png"),
+      icon: "fas fa-mobile-alt",
       projectName: "TwinU App",
       projectDesc:
         "Ứng dụng di động đa nền tảng React Native: UX/UI, tính năng cốt lõi và tích hợp API.",
       footerLink: []
     },
     {
-      image: require("./assets/images/projectTyts.png"),
+      icon: "fas fa-shield-alt",
       projectName: "TYTS Food Safety",
       projectDesc:
         "Phân hệ An toàn Thực phẩm trong hệ thống HIS tuyến phường: giao diện, nghiệp vụ và đồng bộ dữ liệu.",
@@ -382,24 +502,8 @@ const achievementSection = {
   title: emoji("Achievements And Certifications 🏆 "),
   subtitle: "Certificates and milestones from my career",
 
-  achievementsCards: [
-    {
-      title: "English Aptis B1",
-      subtitle: "Chứng chỉ tiếng Anh Aptis trình độ B1.",
-      image: require("./assets/images/aptisLogo.png"),
-      imageAlt: "Aptis Logo",
-      footerLink: []
-    },
-    {
-      title: "School Health Production",
-      subtitle:
-        "Triển khai và vận hành hệ thống Y tế học đường trên toàn tỉnh Nghệ An hơn 3 năm.",
-      image: require("./assets/images/projectSchoolHealth.png"),
-      imageAlt: "School Health Logo",
-      footerLink: []
-    }
-  ],
-  display: true // Set false to hide this section, defaults to true
+  achievementsCards: [],
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Blogs Section
