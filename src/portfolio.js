@@ -23,23 +23,16 @@ const greeting = {
   username: "Trần Hoàng",
   title: "Hi all, I'm Trần Hoàng",
   subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with React / NestJS / Next.js / React Native."
+    "Full Stack / Mobile Developer with 5+ years of experience building React Native apps and web products with React, Next.js and NestJS. Directly shipped 10+ projects, including School Health across Nghe An."
   ),
-  resumeLink:
-    "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
+  resumeLink: "resume", // Keep truthy so the local resume.pdf download button shows
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
+  gmail: "tranhoang011101@gmail.com",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -51,9 +44,11 @@ const skillsSection = {
   title: "What I do",
   subTitle: "REACT, NESTJS, NEXT.JS AND REACT NATIVE",
   skills: [
-    emoji("⚡ Build web applications with React and Next.js"),
-    emoji("⚡ Build backend services with NestJS"),
-    emoji("⚡ Build mobile applications with React Native")
+    emoji(
+      "⚡ Build cross-platform mobile apps with React Native for iOS and Android"
+    ),
+    emoji("⚡ Build web apps and dashboards with React and Next.js"),
+    emoji("⚡ Build backend services and APIs with NestJS / Node.js")
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -91,8 +86,8 @@ const educationInfo = {
     {
       schoolName: "Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội",
       logo: require("./assets/images/uetLogo.png"),
-      subHeader: "UET, Vietnam National University, Hanoi",
-      duration: "September 2019 – July 2023",
+      subHeader: "Công nghệ thông tin · UET, VNU Hanoi",
+      duration: "2019 – 2023",
       desc: ""
     }
   ]
@@ -104,20 +99,20 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "React",
+      Stack: "React Native",
+      progressPercentage: "95%"
+    },
+    {
+      Stack: "React / Next.js",
       progressPercentage: "90%"
     },
     {
       Stack: "NestJS",
-      progressPercentage: "90%"
+      progressPercentage: "85%"
     },
     {
-      Stack: "Next.js",
-      progressPercentage: "90%"
-    },
-    {
-      Stack: "React Native",
-      progressPercentage: "90%"
+      Stack: "TypeScript",
+      progressPercentage: "85%"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
@@ -129,29 +124,186 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer",
-      company: "Facebook",
-      companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      role: "Fullstack Developer",
+      company: "Sao Khuê",
+      companylogo: require("./assets/images/saoKhueLogo.png"),
+      date: "01/2026 – 12/2026",
+      desc: "Công Ty TNHH Dịch Vụ Phần Mềm Sao Khuê. Tham gia phát triển hệ thống y tế và ứng dụng di động đa nền tảng.",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "Phát triển phân hệ An toàn Thực phẩm TYTS tích hợp HIS tuyến phường",
+        "Mobile Developer cho TwinU App trên iOS và Android",
+        "Phối hợp kiểm thử nghiệp vụ và đảm bảo tiến độ theo sprint"
+      ],
+      projects: [
+        {
+          name: "Hệ thống An toàn Thực phẩm TYTS",
+          meta: "01/2026 – 02/2026 · Frontend / Full-stack",
+          bullets: [
+            "Phát triển phân hệ quản lý An toàn Thực phẩm trong HIS tuyến phường",
+            "Xây dựng giao diện, luồng nghiệp vụ và đồng bộ dữ liệu với hệ thống HIS",
+            "Phối hợp kiểm thử và rà soát quy trình trước khi vận hành thực tế"
+          ],
+          tech: ["React", "Next.js", "NestJS", "TypeScript"]
+        },
+        {
+          name: "TwinU App",
+          meta: "03/2026 – 10/2026 · Mobile Developer · React Native",
+          bullets: [
+            "Phát triển ứng dụng di động đa nền tảng iOS và Android",
+            "Xây dựng UX/UI, tính năng cốt lõi và tích hợp API",
+            "Tối ưu hiệu năng, xử lý lỗi và phát hành theo sprint"
+          ],
+          tech: ["React Native", "TypeScript", "REST API"]
+        }
       ]
     },
     {
-      role: "Front-End Developer",
-      company: "Quora",
-      companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Founder / Product Owner",
+      company: "School Health",
+      companylogo: require("./assets/images/schoolHealthLogo.png"),
+      date: "09/2023 – Present",
+      desc: "Xây dựng và làm chủ vòng đời sản phẩm hệ thống Y tế học đường từ ý tưởng, thiết kế đến lập trình và vận hành trên toàn tỉnh Nghệ An.",
+      descBullets: [
+        "Triển khai toàn tỉnh Nghệ An và vận hành ổn định hơn 3 năm",
+        "Thiết kế nghiệp vụ, database schema, backend API và app Web/Mobile",
+        "Làm việc trực tiếp với Sở, xã/phường, nhà trường và đội ngũ y tế",
+        "Thiết lập hạ tầng, phát hành App Store / Google Play và xử lý sự cố production"
+      ],
+      projects: [
+        {
+          name: "School Health System",
+          meta: "09/2023 – Present · Founder / Full-stack",
+          bullets: [
+            "Thiết kế luồng hồ sơ sức khỏe, khám định kỳ, tiêm chủng và xử lý sự cố y tế",
+            "Xây dựng backend/API, phân quyền RBAC và push notification",
+            "Phát triển React Native cho phụ huynh/nhà trường và web portal admin",
+            "Vận hành production liên tục trên toàn tỉnh Nghệ An"
+          ],
+          tech: ["React Native", "React", "Next.js", "NestJS", "Firebase", "OneSignal"]
+        }
+      ]
     },
     {
-      role: "Software Engineer Intern",
-      company: "Airbnb",
-      companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Fullstack Developer",
+      company: "Freelancer",
+      companylogo: require("./assets/images/freelancerLogo.png"),
+      date: "10/2022 – 09/2023",
+      desc: "Thiết kế, phát triển và bảo trì app React Native cùng website React / Next.js. Thường đảm nhận Leader team Mobile.",
+      descBullets: [
+        "Lead team Mobile: lập kế hoạch, phân việc và theo dõi tiến độ",
+        "Tích hợp Web3, WalletConnect, OneSignal, Firebase, IAP và OCR",
+        "Phát hành ứng dụng lên App Store và Google Play"
+      ],
+      projects: [
+        {
+          name: "BicycleFi App",
+          meta: "10/2022 – 12/2022 · Team 2 · React Native",
+          bullets: [
+            "Xây dựng UX/UI và xử lý tương tác Smart Contract",
+            "Tích hợp Firebase, OneSignal, WalletConnect và In-App Purchase"
+          ],
+          tech: ["React Native", "Web3", "Firebase", "OneSignal", "WalletConnect"]
+        },
+        {
+          name: "Ứng dụng Lời giải",
+          meta: "12/2022 – 04/2023 · Team 1 · React Native",
+          bullets: [
+            "Khởi tạo UX/UI, lập kế hoạch và quản lý tiến độ",
+            "Tích hợp OCR, OneSignal và In-App Purchase"
+          ],
+          tech: ["React Native", "OCR", "OneSignal"]
+        },
+        {
+          name: "Sumo Wallet App",
+          meta: "04/2023 – 05/2023 · Team 2 · React Native",
+          bullets: [
+            "Khởi tạo UX/UI dựa trên thiết kế có sẵn, fork MetaMask",
+            "Xử lý Smart Contract qua Web3, ethers.js và WalletConnect"
+          ],
+          tech: ["React Native", "TypeScript", "Web3", "ethers.js", "WalletConnect"]
+        }
+      ]
+    },
+    {
+      role: "React Native Developer",
+      company: "Solashi Holdings",
+      companylogo: require("./assets/images/solashiLogo.png"),
+      date: "10/2022 – 12/2022",
+      desc: "Phát triển, bảo trì và nâng cấp ứng dụng di động tích hợp Blockchain cho khách hàng Nhật Bản.",
+      descBullets: [
+        "Phụ trách sửa lỗi, nâng cấp tính năng và bảo trì app React Native",
+        "Migrate codebase từ JavaScript sang TypeScript",
+        "Tương tác Smart Contract qua Web3 và ethers.js"
+      ],
+      projects: [
+        {
+          name: "Shinobi Wallet App",
+          meta: "10/2022 – 12/2022 · Team 1",
+          bullets: [
+            "Ví crypto trên React Native để lưu trữ và quản lý tài sản số",
+            "Chuyển đổi mã nguồn JS sang TypeScript",
+            "Xử lý luồng Smart Contract và Blockchain API"
+          ],
+          tech: ["React Native", "TypeScript", "Web3", "ethers.js"]
+        }
+      ]
+    },
+    {
+      role: "Mobile Developer",
+      company: "Base Enterprise",
+      companylogo: require("./assets/images/baseLogo.png"),
+      date: "09/2021 – 09/2022",
+      desc: "Phát triển, nâng cấp và bảo trì các ứng dụng React Native trong hệ sinh thái quản trị doanh nghiệp Base.vn.",
+      descBullets: [
+        "Build, kiểm thử và deploy lên App Store / Google Play",
+        "Tích hợp push notification, xác thực và Deep Linking vào Base app",
+        "Làm việc với Xcode và Android Studio trong quy trình phát hành"
+      ],
+      projects: [
+        {
+          name: "Workflow App",
+          meta: "07/2021 – 12/2021 · Team 2",
+          bullets: [
+            "Nâng cấp app quản lý quy trình làm việc và phê duyệt",
+            "Refactor UI: Kanban Board, Linking, Drawer Handle",
+            "Tích hợp Deep Linking của Workflow vào Base app"
+          ],
+          tech: [
+            "React Native",
+            "Firebase",
+            "OneSignal",
+            "react-native-gesture-handler"
+          ]
+        },
+        {
+          name: "Time-off – HRM App",
+          meta: "07/2021 – 09/2021 · Team 1",
+          bullets: [
+            "Phát triển phân hệ quản lý nghỉ phép trong HRM",
+            "Xử lý đăng ký/duyệt nghỉ phép và Deep Linking",
+            "Deploy App Store / Google Play và bảo trì sau phát hành"
+          ],
+          tech: ["React Native", "OneSignal", "react-native-calendar"]
+        },
+        {
+          name: "Overtime – HRM App",
+          meta: "05/2021 – 07/2021 · Team 1",
+          bullets: [
+            "Phát triển phân hệ quản lý giờ làm thêm (OT)",
+            "Ghi nhận, phê duyệt và tính bù giờ làm thêm"
+          ],
+          tech: ["React Native", "OneSignal", "react-native-calendar"]
+        },
+        {
+          name: "Interview & Meeting App",
+          meta: "03/2021 – 05/2021 · Intern · Team 2",
+          bullets: [
+            "Phát triển app đặt lịch họp và phỏng vấn trên mobile",
+            "Sửa lỗi, cập nhật tính năng và tối ưu hiệu năng"
+          ],
+          tech: ["React Native", "OneSignal", "react-native-calendar"]
+        }
+      ]
     }
   ]
 };
@@ -160,38 +312,64 @@ const workExperiences = {
 To know how to get github key look at readme.md */
 
 const openSource = {
-  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
-  display: true // Set false to hide this section, defaults to true
+  showGithubProfile: "false", // Set true or false to show Contact profile using Github, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Some big projects you have worked on
 
 const bigProjects = {
   title: "Big Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  subtitle: "SELECTED PRODUCTS AND APPS FROM MY WORK",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
-        }
-        //  you can add extra buttons here.
-      ]
+      image: require("./assets/images/projectSchoolHealth.png"),
+      projectName: "School Health",
+      projectDesc:
+        "Hệ thống y tế học đường toàn tỉnh Nghệ An: hồ sơ sức khỏe, khám định kỳ, tiêm chủng, sự cố y tế và báo cáo liên thông.",
+      footerLink: []
     },
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://nextu.se/"
-        }
-      ]
+      image: require("./assets/images/projectBase.png"),
+      projectName: "Base.vn Mobile Apps",
+      projectDesc:
+        "Workflow, Time-off, Overtime, Interview & Meeting trên React Native trong hệ sinh thái quản trị doanh nghiệp Base.",
+      footerLink: []
+    },
+    {
+      image: require("./assets/images/projectShinobi.png"),
+      projectName: "Shinobi Wallet",
+      projectDesc:
+        "Ví crypto React Native, migrate JS sang TypeScript, tích hợp Web3 và ethers.js.",
+      footerLink: []
+    },
+    {
+      image: require("./assets/images/projectBicycleFi.png"),
+      projectName: "BicycleFi",
+      projectDesc:
+        "App đạp xe nhận thưởng coin ảo: UX/UI, Smart Contract, Firebase, OneSignal, WalletConnect, IAP.",
+      footerLink: []
+    },
+    {
+      image: require("./assets/images/projectSumo.png"),
+      projectName: "Sumo Wallet",
+      projectDesc:
+        "App quản lý tài chính và tài sản số, fork MetaMask, Web3, ethers.js, WalletConnect.",
+      footerLink: []
+    },
+    {
+      image: require("./assets/images/projectTwinU.png"),
+      projectName: "TwinU App",
+      projectDesc:
+        "Ứng dụng di động đa nền tảng React Native: UX/UI, tính năng cốt lõi và tích hợp API.",
+      footerLink: []
+    },
+    {
+      image: require("./assets/images/projectTyts.png"),
+      projectName: "TYTS Food Safety",
+      projectDesc:
+        "Phân hệ An toàn Thực phẩm trong hệ thống HIS tuyến phường: giao diện, nghiệp vụ và đồng bộ dữ liệu.",
+      footerLink: []
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -202,57 +380,23 @@ const bigProjects = {
 
 const achievementSection = {
   title: emoji("Achievements And Certifications 🏆 "),
-  subtitle:
-    "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
+  subtitle: "Certificates and milestones from my career",
 
   achievementsCards: [
     {
-      title: "Google Code-In Finalist",
-      subtitle:
-        "First Pakistani to be selected as Google Code-in Finalist from 4000 students from 77 different countries.",
-      image: require("./assets/images/codeInLogo.webp"),
-      imageAlt: "Google Code-In Logo",
-      footerLink: [
-        {
-          name: "Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
-        },
-        {
-          name: "Award Letter",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        },
-        {
-          name: "Google Code-in Blog",
-          url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
-        }
-      ]
+      title: "English Aptis B1",
+      subtitle: "Chứng chỉ tiếng Anh Aptis trình độ B1.",
+      image: require("./assets/images/aptisLogo.png"),
+      imageAlt: "Aptis Logo",
+      footerLink: []
     },
     {
-      title: "Google Assistant Action",
+      title: "School Health Production",
       subtitle:
-        "Developed a Google Assistant Action JavaScript Guru that is available on 2 Billion devices world wide.",
-      image: require("./assets/images/googleAssistantLogo.webp"),
-      imageAlt: "Google Assistant Action Logo",
-      footerLink: [
-        {
-          name: "View Google Assistant Action",
-          url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
-        }
-      ]
-    },
-
-    {
-      title: "PWA Web App Developer",
-      subtitle: "Completed Certifcation from SMIT for PWA Web App Development",
-      image: require("./assets/images/pwaLogo.webp"),
-      imageAlt: "PWA Logo",
-      footerLink: [
-        {name: "Certification", url: ""},
-        {
-          name: "Final Project",
-          url: "https://pakistan-olx-1.firebaseapp.com/"
-        }
-      ]
+        "Triển khai và vận hành hệ thống Y tế học đường trên toàn tỉnh Nghệ An hơn 3 năm.",
+      image: require("./assets/images/projectSchoolHealth.png"),
+      imageAlt: "School Health Logo",
+      footerLink: []
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -264,22 +408,9 @@ const blogSection = {
   title: "Blogs",
   subtitle:
     "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
-  displayMediumBlogs: "true", // Set true to display fetched medium blogs instead of hardcoded ones
-  blogs: [
-    {
-      url: "https://blog.usejournal.com/create-a-google-assistant-action-and-win-a-google-t-shirt-and-cloud-credits-4a8d86d76eae",
-      title: "Win a Google Assistant Tshirt and $200 in Google Cloud Credits",
-      description:
-        "Do you want to win $200 and Google Assistant Tshirt by creating a Google Assistant Action in less then 30 min?"
-    },
-    {
-      url: "https://medium.com/@saadpasta/why-react-is-the-best-5a97563f423e",
-      title: "Why REACT is The Best?",
-      description:
-        "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
-    }
-  ],
-  display: true // Set false to hide this section, defaults to true
+  displayMediumBlogs: "false", // Set true to display fetched medium blogs instead of hardcoded ones
+  blogs: [],
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Talks Sections
@@ -290,15 +421,8 @@ const talkSection = {
     "I LOVE TO SHARE MY LIMITED KNOWLEDGE AND GET A SPEAKER BADGE 😅"
   ),
 
-  talks: [
-    {
-      title: "Build Actions For Google Assistant",
-      subtitle: "Codelab at GDG DevFest Karachi 2019",
-      slides_url: "https://bit.ly/saadpasta-slides",
-      event_url: "https://www.facebook.com/events/2339906106275053/"
-    }
-  ],
-  display: true // Set false to hide this section, defaults to true
+  talks: [],
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Podcast Section
@@ -308,10 +432,8 @@ const podcastSection = {
   subtitle: "I LOVE TO TALK ABOUT MYSELF AND TECHNOLOGY",
 
   // Please Provide with Your Podcast embeded Link
-  podcast: [
-    "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
-  ],
-  display: true // Set false to hide this section, defaults to true
+  podcast: [],
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Resume Section
@@ -328,17 +450,17 @@ const contactInfo = {
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
   number: "0989783516",
-  email_address: "saadpasta70@gmail.com"
+  email_address: "tranhoang011101@gmail.com"
 };
 
 // Twitter Section
 
 const twitterDetails = {
   userName: "twitter", //Replace "twitter" with your twitter username without @
-  display: true // Set true to display this section, defaults to false
+  display: false // Set true to display this section, defaults to false
 };
 
-const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+const isHireable = true; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
 
 export {
   illustration,

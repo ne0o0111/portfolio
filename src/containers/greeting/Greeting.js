@@ -53,7 +53,7 @@ export default function Greeting() {
                 {greeting.resumeLink && (
                   <a
                     href={require("./resume.pdf")}
-                    download="Resume.pdf"
+                    download="Tran-Hoang-CV.pdf"
                     className="download-link-button"
                   >
                     <Button text="Download my resume" />

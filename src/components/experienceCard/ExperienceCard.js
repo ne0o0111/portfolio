@@ -1,84 +1,82 @@
-import React, {useState, createRef} from "react";
+import React from "react";
 import "./ExperienceCard.scss";
-import ColorThief from "colorthief";
 
-export default function ExperienceCard({cardInfo, isDark}) {
-  const [colorArrays, setColorArrays] = useState([]);
-  const imgRef = createRef();
-
-  function getColorArrays() {
-    const colorThief = new ColorThief();
-    setColorArrays(colorThief.getColor(imgRef.current));
-  }
-
-  function rgb(values) {
-    return typeof values === "undefined"
-      ? null
-      : "rgb(" + values.join(", ") + ")";
-  }
-
-  const GetDescBullets = ({descBullets, isDark}) => {
-    return descBullets
-      ? descBullets.map((item, i) => (
-          <li
-            key={i}
-            className={isDark ? "subTitle dark-mode-text" : "subTitle"}
-          >
-            {item}
-          </li>
-        ))
-      : null;
-  };
+export default function ExperienceCard({
+  cardInfo,
+  isDark,
+  onClick,
+  variant = "compact",
+  year = ""
+}) {
+  const bullets = (cardInfo.descBullets || []).slice(0, 2);
+  const darkClass = isDark ? "experience-card-dark" : "";
 
   return (
-    <div className={isDark ? "experience-card-dark" : "experience-card"}>
-      <div style={{background: rgb(colorArrays)}} className="experience-banner">
-        <div className="experience-blurred_div"></div>
-        <div className="experience-div-company">
-          <h5 className="experience-text-company">{cardInfo.company}</h5>
-        </div>
-
-        <img
-          crossOrigin={"anonymous"}
-          ref={imgRef}
-          className="experience-roundedimg"
-          src={cardInfo.companylogo}
-          alt={cardInfo.company}
-          onLoad={() => getColorArrays()}
+    <div className={`experience-row ${isDark ? "experience-row-dark" : ""}`}>
+      <div className="experience-year-col">
+        {year ? (
+          <span className="experience-year-label">{year}</span>
+        ) : (
+          <span className="experience-year-spacer" aria-hidden="true" />
+        )}
+        <span
+          className={`experience-year-dot experience-year-dot-${variant}`}
+          aria-hidden="true"
         />
       </div>
-      <div className="experience-text-details">
-        <h5
-          className={
-            isDark
-              ? "experience-text-role dark-mode-text"
-              : "experience-text-role"
+
+      <article
+        className={`experience-card experience-card-${variant} ${darkClass} experience-card-clickable`}
+        onClick={onClick}
+        onKeyDown={e => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            onClick && onClick();
           }
-        >
-          {cardInfo.role}
-        </h5>
-        <h5
-          className={
-            isDark
-              ? "experience-text-date dark-mode-text"
-              : "experience-text-date"
-          }
-        >
-          {cardInfo.date}
-        </h5>
-        <p
-          className={
-            isDark
-              ? "subTitle experience-text-desc dark-mode-text"
-              : "subTitle experience-text-desc"
-          }
-        >
-          {cardInfo.desc}
-        </p>
-        <ul>
-          <GetDescBullets descBullets={cardInfo.descBullets} isDark={isDark} />
-        </ul>
-      </div>
+        }}
+        role={onClick ? "button" : undefined}
+        tabIndex={onClick ? 0 : undefined}
+        aria-label={
+          onClick
+            ? `View details for ${cardInfo.role} at ${cardInfo.company}`
+            : undefined
+        }
+      >
+        <div className="experience-compact-body">
+          <div className="experience-compact-header">
+            <div className="experience-compact-title">
+              <h2 className="experience-text-role">{cardInfo.role}</h2>
+              <span className="experience-title-dot" aria-hidden="true">
+                •
+              </span>
+              <span className="experience-text-company">
+                {cardInfo.company}
+              </span>
+            </div>
+            <span className="experience-date-chip">{cardInfo.date}</span>
+          </div>
+
+          <p className="experience-text-desc">{cardInfo.desc}</p>
+
+          <div className="experience-compact-footer">
+            <ul className="experience-bullet-list">
+              {bullets.map((item, i) => (
+                <li key={i}>
+                  <span className="experience-bullet-arrow" aria-hidden="true">
+                    →
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            {onClick && (
+              <p className="experience-card-hint experience-card-hint-right">
+                Xem chi tiết →
+              </p>
+            )}
+          </div>
+        </div>
+      </article>
     </div>
   );
 }
