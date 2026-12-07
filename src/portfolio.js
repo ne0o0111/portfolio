@@ -38,7 +38,7 @@ const socialMediaLinks = {
   gmail: "tranhoang011101@gmail.com",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
-  display: true // Set true to display this section, defaults to false
+  display: false // Set true to display this section, defaults to false
 };
 
 // Skills Section
@@ -69,6 +69,10 @@ const skillsSection = {
     bi(
       "⚡ Integrate Firebase messaging/analytics, push notifications and App Store / Play releases",
       "⚡ Tích hợp Firebase messaging/analytics, push notification và phát hành App Store / Play"
+    ),
+    bi(
+      "⚡ Ship OTA updates with CodePush on production React Native apps",
+      "⚡ Phát hành cập nhật OTA bằng CodePush cho app React Native production"
     ),
     bi(
       "⚡ Deploy with Docker, Nginx, CI-friendly scripts; Excel/PDF import-export for ops teams",
@@ -124,6 +128,15 @@ https://fontawesome.com/icons?d=gallery */
       iconSrc:
         "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg",
       mono: true
+    },
+    {
+      skillName: "MQTT",
+      iconSrc: "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mqtt.svg",
+      mono: true
+    },
+    {
+      skillName: "CodePush",
+      fontAwesomeClassname: "fas fa-cloud-upload-alt"
     },
     {
       skillName: "Redux",
@@ -221,6 +234,8 @@ const techStack = {
     {Stack: "PostgreSQL / TypeORM", progressPercentage: "80%"},
     {Stack: "Firebase / Push / Ops", progressPercentage: "78%"},
     {Stack: "Redis / RabbitMQ / Socket.IO", progressPercentage: "75%"},
+    {Stack: "MQTT / Device IoT", progressPercentage: "74%"},
+    {Stack: "CodePush / OTA", progressPercentage: "72%"},
     {Stack: "Docker / Nginx / Deploy", progressPercentage: "72%"}
   ],
   displayCodersrank: false
