@@ -2,13 +2,12 @@ import React, {useContext} from "react";
 import {Fade} from "react-reveal";
 import emoji from "react-easy-emoji";
 import "./Greeting.scss";
-import landingPerson from "../../assets/lottie/landingPerson";
-import DisplayLottie from "../../components/displayLottie/DisplayLottie";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
-import {illustration, greeting} from "../../portfolio";
+import {greeting} from "../../portfolio";
 import StyleContext from "../../contexts/StyleContext";
 import useTranslation from "../../hooks/useTranslation";
+import profileImage from "../../assets/images/profile.jpg";
 
 export default function Greeting() {
   const {isDark} = useContext(StyleContext);
@@ -40,15 +39,23 @@ export default function Greeting() {
                 {titleAfter}{" "}
                 <span className="wave-emoji">{emoji("👋")}</span>
               </h1>
-              <p
-                className={
-                  isDark
-                    ? "dark-mode greeting-text-p"
-                    : "greeting-text-p subTitle"
-                }
-              >
-                {L(greeting.subTitle)}
-              </p>
+              <div className="greeting-bio">
+                {(Array.isArray(greeting.subTitle)
+                  ? greeting.subTitle
+                  : [greeting.subTitle]
+                ).map((paragraph, index) => (
+                  <p
+                    key={index}
+                    className={
+                      isDark
+                        ? "dark-mode greeting-text-p"
+                        : "greeting-text-p subTitle"
+                    }
+                  >
+                    {L(paragraph)}
+                  </p>
+                ))}
+              </div>
               <div id="resume" className="empty-div"></div>
               <SocialMedia />
               <div className="button-greeting-div">
@@ -66,14 +73,26 @@ export default function Greeting() {
             </div>
           </div>
           <div className="greeting-image-div">
-            {illustration.animated ? (
-              <DisplayLottie animationData={landingPerson} />
-            ) : (
-              <img
-                alt="man sitting on table"
-                src={require("../../assets/images/manOnTable.svg")}
-              ></img>
-            )}
+            <div
+              className={
+                isDark
+                  ? "profile-badge profile-badge-dark"
+                  : "profile-badge"
+              }
+              aria-label={`${greeting.username} profile badge`}
+              tabIndex={0}
+            >
+              <span className="profile-badge-hole" aria-hidden="true" />
+              <p className="profile-badge-name">{greeting.badgeName}</p>
+              <div className="profile-badge-photo">
+                <img
+                  className="profile-badge-img"
+                  alt={greeting.username}
+                  src={profileImage}
+                />
+              </div>
+              <p className="profile-badge-handle">{greeting.badgeHandle}</p>
+            </div>
           </div>
         </div>
       </div>
