@@ -3,6 +3,7 @@ const translations = {
     nav: {
       skills: "Skills",
       experience: "Work Experiences",
+      personalProjects: "Personal",
       projects: "Projects",
       resume: "Resume",
       contact: "Contact Me"
@@ -51,6 +52,7 @@ const translations = {
     nav: {
       skills: "Kỹ năng",
       experience: "Kinh nghiệm",
+      personalProjects: "Cá nhân",
       projects: "Dự án",
       resume: "CV",
       contact: "Liên hệ"

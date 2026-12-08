@@ -613,6 +613,40 @@ const openSource = {
   display: false
 };
 
+const personalProjects = {
+  title: bi("Personal Projects", "Dự án cá nhân"),
+  eyebrow: bi("SIDE PROJECTS", "DỰ ÁN CÁ NHÂN"),
+  subtitle: bi(
+    "Products I own, build, and run myself.",
+    "Những sản phẩm mình sở hữu, xây dựng và vận hành."
+  ),
+  comingSoon: bi(
+    "More personal builds coming soon.",
+    "Sẽ sớm có thêm sản phẩm cá nhân khác."
+  ),
+  projects: [
+    {
+      name: "Ergonic",
+      tagline: bi("Work in all dimensions.", "Làm việc trên mọi chiều không gian."),
+      description: bi(
+        "Open-source project management system — workspaces, issues, and team collaboration. Self-hosted personal product.",
+        "Hệ thống quản lý dự án open-source — workspace, issue và cộng tác nhóm. Sản phẩm cá nhân self-host."
+      ),
+      chips: [
+        bi("Self-host", "Self-host"),
+        bi("Open source", "Open source"),
+        bi("Workspaces", "Workspaces"),
+        bi("Issues", "Issues")
+      ],
+      ctaLabel: bi("Visit ergonic.hspt.vn", "Xem ergonic.hspt.vn"),
+      ctaUrl: "https://ergonic.hspt.vn",
+      badge: bi("Personal product", "Sản phẩm cá nhân"),
+      previewWorkspace: "ergonic / core-workspace"
+    }
+  ],
+  display: true
+};
+
 const bigProjects = {
   title: bi("Big Projects", "Dự án nổi bật"),
   subtitle: bi(
@@ -728,6 +762,7 @@ export {
   techStack,
   workExperiences,
   openSource,
+  personalProjects,
   bigProjects,
   achievementSection,
   blogSection,

@@ -14,7 +14,8 @@ import {
   talkSection,
   achievementSection,
   resumeSection,
-  bigProjects
+  bigProjects,
+  personalProjects
 } from "../../portfolio";
 
 function Header() {
@@ -27,6 +28,7 @@ function Header() {
   const viewBlog = blogSection.display;
   const viewTalks = talkSection.display;
   const viewResume = resumeSection.display;
+  const viewPersonalProjects = personalProjects.display;
   const viewProjects = bigProjects.display;
 
   return (
@@ -54,6 +56,11 @@ function Header() {
           {viewExperience && (
             <li>
               <a href="#experience">{t("nav.experience")}</a>
+            </li>
+          )}
+          {viewPersonalProjects && (
+            <li>
+              <a href="#personal-projects">{t("nav.personalProjects")}</a>
             </li>
           )}
           {viewProjects && (

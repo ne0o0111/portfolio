@@ -1,0 +1,351 @@
+@import "../../_globalColor";
+
+.personal-projects {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 10px 40px;
+}
+
+.pp-header {
+  margin-bottom: 2rem;
+}
+
+.pp-eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $githubProfileCardBorder;
+}
+
+.pp-title {
+  margin-bottom: 0.75rem;
+}
+
+.pp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pp-featured {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 1.5rem 2rem;
+  align-items: stretch;
+  padding: 1.75rem;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: rgba(0, 0, 0, 0.12) 0 12px 28px -18px;
+}
+
+.pp-featured-dark {
+  background: #1a1f2c;
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 16px 36px -20px rgba(0, 0, 0, 0.7);
+}
+
+.pp-featured-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.pp-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.pp-logo-mark {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 22px;
+}
+
+.pp-logo-mark span {
+  display: block;
+  width: 6px;
+  border-radius: 2px;
+  background: $githubProfileCardBorder;
+  transform: skewX(-18deg);
+}
+
+.pp-logo-mark span:nth-child(1) {
+  height: 10px;
+}
+.pp-logo-mark span:nth-child(2) {
+  height: 16px;
+}
+.pp-logo-mark span:nth-child(3) {
+  height: 22px;
+}
+
+.pp-brand-name {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: $textColor;
+}
+
+.personal-projects-dark .pp-brand-name {
+  color: $textColorDark;
+}
+
+.pp-tagline {
+  margin: 0 0 0.85rem;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: $subTitle;
+}
+
+.personal-projects-dark .pp-tagline {
+  color: rgba(222, 226, 243, 0.78);
+}
+
+.pp-desc {
+  margin: 0 0 1.1rem;
+  font-size: 15px;
+  line-height: 1.6;
+  color: $subTitle;
+  max-width: 36rem;
+}
+
+.personal-projects-dark .pp-desc {
+  color: rgba(199, 196, 216, 0.92);
+}
+
+.pp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.35rem;
+}
+
+.pp-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(108, 99, 255, 0.28);
+  background: rgba(108, 99, 255, 0.08);
+  color: $githubProfileCardBorder;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.personal-projects-dark .pp-chip {
+  border-color: rgba(108, 99, 255, 0.35);
+  background: rgba(108, 99, 255, 0.12);
+  color: #c4c0ff;
+}
+
+.pp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.1rem;
+}
+
+.pp-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.7rem 1.15rem;
+  border-radius: 8px;
+  background: $githubProfileCardBorder;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.pp-cta:hover {
+  background: $buttonColor;
+  transform: translateY(-1px);
+}
+
+.pp-cta i {
+  font-size: 12px;
+}
+
+.pp-badge {
+  font-size: 13px;
+  font-weight: 500;
+  color: $subTitle;
+}
+
+.personal-projects-dark .pp-badge {
+  color: rgba(199, 196, 216, 0.85);
+}
+
+.pp-preview {
+  min-height: 260px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #0e131f;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.personal-projects-dark .pp-preview {
+  border-color: rgba(255, 255, 255, 0.08);
+  background: #0e131f;
+}
+
+.pp-preview-chrome {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  background: #161b27;
+}
+
+.pp-preview-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(199, 196, 216, 0.35);
+}
+
+.pp-preview-path {
+  margin-left: 0.5rem;
+  font-size: 11px;
+  color: rgba(199, 196, 216, 0.7);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.pp-preview-board {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  padding: 0.85rem;
+}
+
+.pp-preview-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.pp-preview-col-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(222, 226, 243, 0.72);
+  text-transform: uppercase;
+}
+
+.pp-preview-count {
+  min-width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(108, 99, 255, 0.18);
+  color: #c4c0ff;
+  font-size: 9px;
+}
+
+.pp-preview-card {
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: linear-gradient(
+    180deg,
+    rgba(37, 42, 54, 0.95) 0%,
+    rgba(26, 31, 44, 0.95) 100%
+  );
+}
+
+.pp-preview-col:nth-child(2) .pp-preview-card:first-of-type {
+  border-color: rgba(108, 99, 255, 0.35);
+  background: linear-gradient(
+    180deg,
+    rgba(99, 42, 153, 0.35) 0%,
+    rgba(26, 31, 44, 0.95) 100%
+  );
+}
+
+.pp-coming-soon {
+  margin: 1.75rem 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: $subTitle;
+}
+
+.personal-projects-dark .pp-coming-soon {
+  color: rgba(199, 196, 216, 0.7);
+}
+
+@media (max-width: 992px) {
+  .pp-featured {
+    grid-template-columns: 1fr;
+  }
+
+  .pp-preview {
+    min-height: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pp-header {
+    text-align: center;
+  }
+
+  .pp-brand-row {
+    justify-content: center;
+  }
+
+  .pp-tagline,
+  .pp-desc {
+    text-align: center;
+  }
+
+  .pp-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .pp-chips,
+  .pp-actions {
+    justify-content: center;
+  }
+
+  .pp-brand-name {
+    font-size: 24px;
+  }
+
+  .pp-featured {
+    padding: 1.25rem;
+  }
+
+  .pp-preview-board {
+    gap: 0.45rem;
+    padding: 0.65rem;
+  }
+
+  .pp-preview-card {
+    height: 28px;
+  }
+}
