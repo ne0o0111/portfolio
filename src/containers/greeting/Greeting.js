@@ -9,6 +9,20 @@ import StyleContext from "../../contexts/StyleContext";
 import useTranslation from "../../hooks/useTranslation";
 import profileImage from "../../assets/images/profile.jpg";
 
+function renderRichText(text) {
+  const parts = String(text).split(/(\*\*[^*]+\*\*)/g);
+  return parts.map((part, index) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return (
+        <strong key={index} className="greeting-emphasis">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    return <React.Fragment key={index}>{part}</React.Fragment>;
+  });
+}
+
 export default function Greeting() {
   const {isDark} = useContext(StyleContext);
   const {t, L} = useTranslation();
@@ -52,7 +66,7 @@ export default function Greeting() {
                         : "greeting-text-p subTitle"
                     }
                   >
-                    {L(paragraph)}
+                    {renderRichText(L(paragraph))}
                   </p>
                 ))}
               </div>

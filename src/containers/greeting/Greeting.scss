@@ -65,6 +65,15 @@
   max-width: 42rem;
 }
 
+.greeting-emphasis {
+  color: $textColor;
+  font-weight: 700;
+}
+
+.dark-mode .greeting-emphasis {
+  color: white;
+}
+
 .greeting-image-div {
   display: flex;
   align-items: center;
